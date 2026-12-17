@@ -1,0 +1,1 @@
+{"error": {"code": "no_route_with_profile", "message": "A route exists only through connections this profile avoids (e.g. stairs). No accessible alternative exists in the OSM data.", "details": {"profile": "step_free", "origin_node": "11461297084", "destination_node": "2823833452"}}}

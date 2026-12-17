@@ -1,0 +1,383 @@
+{
+ "stats": {
+  "nodes": 1447,
+  "directed_edges": 3630,
+  "edges_by_type": {
+   "street": 1264,
+   "sidewalk": 1644,
+   "footway": 390,
+   "underpass": 42,
+   "pedestrian_area": 6,
+   "steps": 48,
+   "elevated_path": 222,
+   "bridge": 12,
+   "elevator": 2
+  },
+  "components": 2,
+  "largest_component": 1445,
+  "verified_vertical_ways": 15,
+  "elevator_nodes_split": 1,
+  "report": {
+   "total_osm_nodes": 1820,
+   "total_osm_ways": 678,
+   "highway_ways": 678,
+   "walkable_ways": 626,
+   "steps_ways": 16,
+   "ramp_ways": 0,
+   "elevator_nodes": 4,
+   "elevator_ways": 1,
+   "elevated_or_bridge_ways": 28,
+   "elevated_path_ways": 25,
+   "underpass_ways": 9,
+   "missing_node_references": 0,
+   "ambiguous_or_unknown_transitions": 10,
+   "level_conflict_shared_nodes": 6,
+   "verified_vertical_ways": 15,
+   "unverified_vertical_ways": 1,
+   "verified_elevator_connections": 1,
+   "disconnected_components": 2,
+   "component_sizes": [
+    1445,
+    2
+   ]
+  },
+  "skipped_non_pedestrian_ways": 37,
+  "warning_count": 46
+ },
+ "warnings": [
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277885771
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277885772
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277885773
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277885774
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277945779
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277945780
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277945794
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 277945796
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 279829745
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 469064328
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 485556246
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 888695545
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 888695557
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 893820035
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 939433102
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 939433103
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 1222160773
+  },
+  {
+   "code": "multi_level_way_ambiguous",
+   "severity": "warning",
+   "message": "Way has a multi-valued level tag; level treated as unknown.",
+   "way_id": 1275409962
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 1285638361
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 1285638363
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 1285638364
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 1292928428
+  },
+  {
+   "code": "area_polygon_skipped",
+   "severity": "info",
+   "message": "Pedestrian area polygon not routed (no inferred internal connections).",
+   "way_id": 1292928430
+  },
+  {
+   "code": "missing_level_metadata",
+   "severity": "warning",
+   "message": "Bridge/tunnel way has no layer or level tag; level unknown.",
+   "way_id": 1292928431
+  },
+  {
+   "code": "elevator_level_tag_mismatch",
+   "severity": "warning",
+   "message": "Elevator node's own level tag does not match the layers of the ways it joins; connection is real (shared node) but the stated levels are unreliable.",
+   "osm_node": 2823300832,
+   "elevator_level_tag": "1;3",
+   "joined_way_levels": [
+    -1.0,
+    2.0
+   ]
+  },
+  {
+   "code": "level_conflict_at_shared_node",
+   "severity": "warning",
+   "message": "Ways on different levels share a node (not an elevator); node level unknown.",
+   "osm_node": 2823895887,
+   "levels": [
+    1.0,
+    2.0
+   ],
+   "way_ids": [
+    277885765,
+    277951748
+   ]
+  },
+  {
+   "code": "level_conflict_at_shared_node",
+   "severity": "warning",
+   "message": "Ways on different levels share a node (not an elevator); node level unknown.",
+   "osm_node": 2823833421,
+   "levels": [
+    1.0,
+    2.0
+   ],
+   "way_ids": [
+    277945772,
+    277945775
+   ]
+  },
+  {
+   "code": "level_conflict_at_shared_node",
+   "severity": "warning",
+   "message": "Ways on different levels share a node (not an elevator); node level unknown.",
+   "osm_node": 2823299582,
+   "levels": [
+    1.0,
+    2.0
+   ],
+   "way_ids": [
+    277945774,
+    277945775,
+    1077054295,
+    1077054296
+   ]
+  },
+  {
+   "code": "level_conflict_at_shared_node",
+   "severity": "warning",
+   "message": "Ways on different levels share a node (not an elevator); node level unknown.",
+   "osm_node": 2823895888,
+   "levels": [
+    1.0,
+    2.0
+   ],
+   "way_ids": [
+    277951749,
+    277951750
+   ]
+  },
+  {
+   "code": "level_conflict_at_shared_node",
+   "severity": "warning",
+   "message": "Ways on different levels share a node (not an elevator); node level unknown.",
+   "osm_node": 2823895889,
+   "levels": [
+    1.0,
+    2.0
+   ],
+   "way_ids": [
+    277951750,
+    1501251547
+   ]
+  },
+  {
+   "code": "level_conflict_at_shared_node",
+   "severity": "warning",
+   "message": "Ways on different levels share a node (not an elevator); node level unknown.",
+   "osm_node": 11002480618,
+   "levels": [
+    -1.0,
+    0.0
+   ],
+   "way_ids": [
+    1054120756,
+    1184565792
+   ]
+  },
+  {
+   "code": "incline_contradicts_levels",
+   "severity": "warning",
+   "message": "Incline tag disagrees with end-node levels; direction left unknown rather than guessed.",
+   "way_id": 261569309
+  },
+  {
+   "code": "vertical_same_level",
+   "severity": "info",
+   "message": "steps connects endpoints with the same level value.",
+   "way_id": 277885761
+  },
+  {
+   "code": "vertical_endpoint_unverified",
+   "severity": "warning",
+   "message": "steps way has an end node not shared with any other walkable way; not routable.",
+   "way_id": 277885763,
+   "kind": "steps"
+  },
+  {
+   "code": "vertical_same_level",
+   "severity": "info",
+   "message": "steps connects endpoints with the same level value.",
+   "way_id": 277885767
+  },
+  {
+   "code": "vertical_same_level",
+   "severity": "info",
+   "message": "steps connects endpoints with the same level value.",
+   "way_id": 277945790
+  },
+  {
+   "code": "vertical_same_level",
+   "severity": "info",
+   "message": "steps connects endpoints with the same level value.",
+   "way_id": 277945792
+  },
+  {
+   "code": "vertical_same_level",
+   "severity": "info",
+   "message": "steps connects endpoints with the same level value.",
+   "way_id": 277945798
+  },
+  {
+   "code": "transition_levels_unknown",
+   "severity": "warning",
+   "message": "Vertical way end level(s) unknown; transition direction/levels not asserted.",
+   "way_id": 1234764336,
+   "kind": "steps"
+  },
+  {
+   "code": "transition_direction_unknown",
+   "severity": "warning",
+   "message": "No incline tag and levels unknown; ascent/descent cannot be stated.",
+   "way_id": 1234764336
+  },
+  {
+   "code": "transition_levels_unknown",
+   "severity": "warning",
+   "message": "Vertical way end level(s) unknown; transition direction/levels not asserted.",
+   "way_id": 1234764338,
+   "kind": "steps"
+  },
+  {
+   "code": "transition_direction_unknown",
+   "severity": "warning",
+   "message": "No incline tag and levels unknown; ascent/descent cannot be stated.",
+   "way_id": 1234764338
+  },
+  {
+   "code": "elevator_not_connected",
+   "severity": "info",
+   "message": "Elevator node is on no walkable way in this extract (no verified connection); not used.",
+   "osm_node": 402612886
+  },
+  {
+   "code": "elevator_not_connected",
+   "severity": "info",
+   "message": "Elevator node is on no walkable way in this extract (no verified connection); not used.",
+   "osm_node": 5208498559
+  },
+  {
+   "code": "elevator_not_connected",
+   "severity": "info",
+   "message": "Elevator node is on no walkable way in this extract (no verified connection); not used.",
+   "osm_node": 5208498560
+  },
+  {
+   "code": "elevator_way_not_routable",
+   "severity": "info",
+   "message": "highway=elevator way (cab outline) carries no verified level connection; not used.",
+   "way_id": 1275409962
+  }
+ ]
+}

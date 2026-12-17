@@ -1,0 +1,1 @@
+{"error": {"code": "disconnected", "message": "Origin and destination are on physically disconnected pedestrian networks (no shared OSM nodes or verified vertical connection).", "details": {"origin_node": "2671667950", "destination_node": "11842373511", "origin_component_size": 1445, "destination_component_size": 2}}}

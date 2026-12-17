@@ -1,0 +1,1 @@
+{"error": {"code": "outside_coverage", "message": "Origin and destination must BOTH be inside a loaded area. Move the map to an area (e.g. High Line) and tap inside its outline.", "details": {"areas": {"high_line": {"name": "High Line", "south": 40.7379801, "west": -74.0111722, "north": 40.7512492, "east": -73.9913883}}}}}
