@@ -1,3 +1,4 @@
+<img width="380" height="832" alt="Screenshot 2026-12-17 at 8 29 49 PM" src="https://github.com/user-attachments/assets/06848d7c-4ff7-46f7-a24f-ff41576f71c9" />
 # JAUNT --- Elevation-Aware Pedestrian Navigation
 
 Jaunt is a pedestrian-navigation application that computes routes over a
